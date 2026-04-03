@@ -1,0 +1,2 @@
+# processed_CAIL2018
+通过预处理将CAIL数据集中的事实描述转换为词向量id，并且去掉一些没用的json
